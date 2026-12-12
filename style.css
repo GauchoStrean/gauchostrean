@@ -64,3 +64,22 @@ body:after{content:'🎄';position:fixed;right:18px;bottom:12px;font-size:34px;o
 .santa-hat-overlay{position:absolute;width:112%;height:auto;max-width:none;top:-24%;right:-9%;z-index:3;pointer-events:none;object-fit:contain}
 @media(max-width:600px){.logo-wrap{width:126px;height:126px}}
 @media(max-width:380px){.logo-wrap{width:108px;height:108px}}
+
+
+/* Banner de Natal com cassino: imagem decorativa substitui a árvore do rodapé. */
+body:after{content:none !important;display:none !important}
+.hero-art{
+  background-image:linear-gradient(90deg,rgba(8,7,17,.12),rgba(8,7,17,.04)),url('./casino-natal.png') !important;
+  background-size:cover !important;
+  background-position:center 52% !important;
+  align-items:flex-end;
+  justify-content:flex-start;
+  min-height:232px;
+}
+.hero-art:before{border-color:#bd77ff55;box-shadow:0 0 0 36px #8249d00b,0 0 0 78px #8249d009}
+.hero-art:after{content:'✦  ✧  ✦  ✧  ✦  ❄' !important;color:#f3c969;text-shadow:0 0 14px #bd77ff,0 0 12px #f3c969}
+.status{padding:9px 13px;border:1px solid #bd77ff55;border-radius:999px;background:rgba(10,7,20,.68);backdrop-filter:blur(8px);color:#f3dca6;text-shadow:0 0 12px #bd77ff}
+.top-twitch{border-color:#bd77ff80;box-shadow:0 0 20px #8c35ff20}
+.houses .house{border-color:#bd77ff42}
+.houses .house:hover{border-color:#f3c969a8;box-shadow:0 10px 32px #8c35ff20}
+@media(max-width:600px){.hero-art{background-position:58% center !important;min-height:210px}}
